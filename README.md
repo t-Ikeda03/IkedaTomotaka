@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @IkedaTomotaka
+- 👋 Hi, I’m @Sarada
 - 👀 I’m interested in ...
 I am currently interested in systems engineer and programmer.
 
